@@ -45,5 +45,5 @@ Alongside academic research, I build full-stack and backend solutions, explore *
 ## 📬 Contact
 
 * **GitHub:** [github.com/honorato-victor](https://github.com/honorato-victor)
-* **LinkedIn:** *(cole seu link do LinkedIn aqui)*
-* **Email:** *(cole seu e-mail profissional aqui)*
+* **LinkedIn:** https://www.linkedin.com/in/victor-honorato-141514379/
+* **Email:** victorrafhael029@gmail.com
