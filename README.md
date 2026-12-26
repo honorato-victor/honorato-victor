@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Victor Honorato
 
-💻 Telecommunications Engineering Student at Inatel | 🔬 6G & BD-RIS Undergraduate Researcher | 🎯 Focused on Software Engineering, R&D, and AI Security
+💻 Telecommunications Engineering Student at Inatel | 🔬 6G, IoT & BD-RIS Researcher | 🎯 Focused on Telecom R&D, Applied AI, and AI Security
 
 ---
 
